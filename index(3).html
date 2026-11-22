@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="CONSTRUX MULTI-BIZ NIG. LTD. – building, construction and architectural services in Ibadan (Oyo State) and Jos (Plateau State).">
+<meta name="theme-color" content="#17382a">
+<title>CONSTRUX MULTI-BIZ NIG. LTD. | Building & Construction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#17382a;--deep:#0f2a1e;--cream:#f5f1e6;--sand:#ebe5d3;--orange:#e8671c;--ink:#1b1f1c;--muted:#5f685f;--line:#d9d3bf;--max:1160px;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;overflow-x:clip;background:var(--cream);color:var(--ink);font:400 16px/1.65 "DM Sans",sans-serif;padding-bottom:env(safe-area-inset-bottom,0)}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}
+h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-.03em;line-height:1.15;margin:0}
+.touch-grid>*,form>*,.gallery>*,.svc-grid>*,.loc-grid>*{min-width:0}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.topbar{background:var(--deep);color:#d6dcd4;font-size:13px;padding-top:env(safe-area-inset-top,0)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:20;background:rgba(245,241,230,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font:800 16px/1.1 Manrope,sans-serif}
+.brand i{width:40px;height:40px;background:var(--orange);color:#fff;display:grid;place-items:center;font-style:normal;font-size:19px}
+.brand small{display:block;font:500 10px "DM Sans",sans-serif;color:var(--muted);margin-top:3px}
+.links{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:600}
+.links a:hover{color:var(--orange)}
+.pill{background:var(--orange);color:#fff;padding:11px 20px;border-radius:30px}.links .pill:hover{color:#fff;background:#c9570f}
+.menu{display:none;background:none;border:0;font-size:28px;color:var(--ink);cursor:pointer}
+.hero{background:var(--green);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/64px 64px,linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/64px 64px}
+.hero .wrap{position:relative;padding:110px 0 120px;max-width:880px;margin-left:max(20px,calc((100vw - var(--max))/2))}
+.hero h1{font-size:clamp(40px,6vw,72px);font-weight:800}.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p{max-width:540px;font-size:18px;color:#cfd9d0;margin:24px 0 32px}
+.btn{display:inline-block;padding:14px 26px;border-radius:30px;font-weight:700;font-size:14px;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-o{background:var(--orange);color:#fff}.btn-l{border-color:#7f9a88;color:#fff}.btn-d{background:var(--green);color:#fff}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:96px 0}
+.head{max-width:640px;margin-bottom:40px}.head h2{font-size:clamp(30px,4vw,44px)}.head p{color:var(--muted);margin:12px 0 0}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}.about h2{font-size:clamp(32px,4vw,46px)}.about p{font-size:18px;color:#3d463f;margin:0 0 18px;max-width:640px}
+.vm{background:var(--green);color:#fff}.vm-grid{display:grid;grid-template-columns:1fr 1fr}
+.vm-grid>div{padding:10px 56px}.vm-grid>div+div{border-left:1px solid #3f6150}
+.vm h2{font-size:30px;margin-bottom:14px}.vm p{color:#d3ddd5;font-size:18px;margin:0;max-width:480px}
+.svc{background:var(--sand)}.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border-top:4px solid var(--orange);padding:28px 26px 32px}.card h3{font-size:20px;margin-bottom:8px}.card p{margin:0;color:var(--muted);font-size:15px}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.proj{background:#fff;border:1px solid var(--line)}
+.proj .ph{aspect-ratio:4/3;background:var(--sand)}.proj .ph img{height:100%;background:var(--sand)}
+.proj .empty{height:100%;display:grid;place-items:center;text-align:center;padding:20px;border:2px dashed #b9b196;color:var(--muted);font-size:14px;margin:12px;height:calc(100% - 24px)}
+.proj .body{padding:22px 24px 26px;border-top:4px solid var(--orange)}.proj h3{font-size:21px;margin-bottom:12px}
+.proj dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0 0 12px;font-size:14px}.proj dt{font-weight:700;color:var(--green)}.proj dd{margin:0}
+.proj p{margin:0;color:#3d463f;font-size:15px}.note{margin:28px 0 0;color:var(--muted);font-size:14px}.soon{grid-column:1/-1;text-align:center;color:var(--muted)}
+.loc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.loc{padding:28px 26px;background:#fff;border:1px solid var(--line)}.loc h3{font-size:20px}.loc p{margin:4px 0 0;color:var(--muted)}
+.touch{background:var(--sand)}.touch-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.touch ul{list-style:none;padding:0;margin:24px 0 0}.touch li{padding:14px 0;border-bottom:1px solid var(--line);font-size:18px;font-weight:500}.touch li small{display:block;font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.04em}
+.quote{background:var(--green);color:#fff}.quote .head p{color:#cfd9d0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;background:var(--cream);color:var(--ink);padding:30px}
+label{display:grid;gap:5px;font-size:13px;font-weight:700}.full{grid-column:1/-1}
+input,select,textarea{font:inherit;padding:12px;border:1px solid #bdb59b;background:#fff;border-radius:4px;width:100%}
+.perks{display:flex;gap:26px;flex-wrap:wrap;margin-top:22px;font-weight:600}.perks span:before{content:"✓ ";color:var(--orange)}
+footer{background:var(--deep);color:#b9c5bb;padding:34px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot b{color:#fff;font-family:Manrope,sans-serif}
+@media(max-width:1100px){.menu{display:block}.links{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);flex-direction:column;align-items:flex-start;padding:18px 24px 26px;border-bottom:1px solid var(--line);max-height:calc(100vh - 76px);overflow-y:auto}.links.open{display:flex}}
+@media(max-width:1000px){.about,.touch-grid{grid-template-columns:1fr;gap:28px}}
+@media(max-width:860px){.hero .wrap{padding:76px 0 84px;margin-left:20px;width:calc(100% - 40px)}section{padding:68px 0}
+.vm-grid{grid-template-columns:1fr}.vm-grid>div{padding:10px 0}.vm-grid>div+div{border-left:0;border-top:1px solid #3f6150;margin-top:28px;padding-top:28px}
+.svc-grid,.loc-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.gallery{grid-template-columns:1fr}}
+@media(max-width:540px){.brand{font-size:13px}.brand i{width:34px;height:34px;font-size:16px}.brand small{font-size:9px}.nav{gap:8px}form{padding:20px}.btn{padding:13px 20px}.svc-grid,.loc-grid,form{grid-template-columns:1fr}.topbar .wrap span+span{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>+234 807 730 5660</span><span>construxnigltd06@gmail.com</span></div></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><i>C</i><span>CONSTRUX MULTI-BIZ NIG. LTD.<small><b style="color:var(--orange)">RC: 1644307</b> · Building & Construction</small></span></a>
+<button class="menu" aria-label="Open menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+<nav class="links" id="links"><a href="#home">Home</a><a href="#about">Who We Are</a><a href="#vision">Vision & Mission</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#locations">Locations</a><a href="#contact">Contact Us</a><a class="pill" href="#quote">Get a Quote</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home" style="padding:0"><div class="wrap">
+<h1>Building with purpose. Delivering with <em>precision.</em></h1>
+<p>We build, renovate and deliver projects with quality workmanship, careful planning and attention to detail.</p>
+<div class="actions"><a class="btn btn-o" href="#services">Explore Our Services</a><a class="btn btn-l" href="#quote">Discuss a Project</a></div>
+</div></section>
+
+<section id="about"><div class="wrap about"><div><h2>Who We Are</h2></div><div>
+<p><b>CONSTRUX MULTI-BIZ NIG. LTD.</b> (RC: 1644307) is a building, construction and architectural establishment with expertise in civil and building design and construction.</p>
+<p>Our experienced directors and technical team combine professional knowledge, resources and practical expertise to deliver projects that meet the requirements of our clients.</p></div></div></section>
+
+<section class="vm" id="vision"><div class="wrap vm-grid">
+<div><h2>Our Vision</h2><p>To continuously attain consistency in the area of project/service delivery to our clients and create a sustainable business for future expansion in the built environment.</p></div>
+<div><h2>Our Mission</h2><p>To provide affordable and innovative service to all our clients. The record of our performance will serve as the basis for growth and sustaining our position as a proven and leading indigenous organization.</p></div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap"><div class="head"><h2>Our Services</h2><p>Comprehensive construction solutions.</p></div>
+<div class="svc-grid">
+<article class="card"><h3>Building Construction</h3><p>Residential, commercial and institutional buildings.</p></article>
+<article class="card"><h3>Architectural Design</h3><p>Innovative and functional designs.</p></article>
+<article class="card"><h3>Civil Engineering</h3><p>Structural works and site development.</p></article>
+<article class="card"><h3>Renovation & Remodeling</h3><p>Property upgrades and refurbishment.</p></article>
+<article class="card"><h3>Roads & Drainage</h3><p>Roads, drainage and interlocking.</p></article>
+<article class="card"><h3>Installations & Finishing</h3><p>Electrical, plumbing, POP, tiling and finishing.</p></article>
+</div></div></section>
+
+<section id="projects"><div class="wrap"><div class="head"><h2>Our Projects</h2><p>A portfolio of quality work.</p></div>
+<div class="gallery" id="gallery"></div><p class="note">Note: funding delays are considered a major factor that can affect construction works.</p></div></section>
+
+<section class="svc" id="locations"><div class="wrap"><div class="head"><h2>Our Locations</h2><p>Our offices. Your trusted partner.</p></div>
+<div class="loc-grid">
+<div class="loc"><h3>Ibadan Office</h3><p style="color:var(--ink);font-weight:500">57, Old-Ife Road</p><p>Oyo State</p></div>
+<div class="loc"><h3>Jos Office</h3><p style="color:var(--ink);font-weight:500">7T Dadin-Kowa</p><p>Plateau State</p></div>
+<div class="loc"><h3>Registered Office</h3><p style="color:var(--ink);font-weight:500">1 Lakanmi Street, Total Garden</p><p>Ibadan, Oyo State</p></div>
+</div></div></section>
+
+<section class="touch" id="contact"><div class="wrap touch-grid"><div><h2 style="font-size:clamp(30px,4vw,44px)">Contact Us</h2><p style="color:var(--muted)">Let’s talk about your project.</p></div>
+<ul><li><small>PHONE</small><a href="tel:+2348077305660">+234 807 730 5660</a></li><li><small>EMAIL</small><a href="mailto:construxnigltd06@gmail.com">construxnigltd06@gmail.com</a></li></ul></div></section>
+
+<section class="quote" id="quote"><div class="wrap touch-grid"><div><div class="head"><h2>Get a Quote</h2><p>Tell us about your project. Fill the form and our team will get back to you promptly.</p></div>
+<div class="perks"><span>Free Consultation</span><span>Competitive Pricing</span><span>Professional Service</span></div></div>
+<form id="qf">
+<label>Full Name *<input name="name" required></label><label>Phone Number *<input name="phone" type="tel" required></label>
+<label>Email Address *<input name="email" type="email" required></label><label>Type of Project *<select name="type" required><option value="">Select…</option><option>Building Construction</option><option>Architectural Design</option><option>Civil Engineering</option><option>Renovation & Remodeling</option><option>Roads & Drainage</option><option>Installations & Finishing</option><option>Other</option></select></label>
+<label class="full">Project Location *<input name="loc" required></label>
+<label class="full">Project Description *<textarea name="desc" rows="4" required></textarea></label>
+<button class="btn btn-o full" type="submit">Request a Quote via WhatsApp</button>
+<a class="full" id="mail" href="mailto:construxnigltd06@gmail.com" style="text-align:center;font-size:14px;text-decoration:underline">Prefer email? Send the request by email</a>
+</form></div></section>
+</main>
+<footer><div class="wrap foot"><div><b>CONSTRUX MULTI-BIZ NIG. LTD.</b><br>RC: 1644307 · Ibadan · Jos</div><div>+234 807 730 5660 · construxnigltd06@gmail.com</div><div>© <span id="yr"></span> CONSTRUX MULTI-BIZ NIG. LTD.</div></div></footer>
+<script>
+/* One entry per project photo; details copied from the source project pages. */
+const PROJECTS=[
+{"img": "images/project-01.jpg", "title": "Agodi, Ibadan", "location": "Agodi, Ibadan", "timeframe": "10 months", "status": "", "text": ""},
+{"img": "images/project-02.jpg", "title": "Laaniba, Ibadan", "location": "Laaniba, Ibadan", "timeframe": "11 months (estimated)", "status": "Ongoing construction", "text": ""},
+{"img": "images/project-03.jpg", "title": "Akobo, Ibadan", "location": "Akobo, Ibadan", "timeframe": "8 months (estimated)", "status": "Ongoing construction", "text": ""},
+{"img": "images/project-04.jpg", "title": "Idi-Ishin, Jericho, Ibadan", "location": "Idi-Ishin, Jericho, Ibadan", "timeframe": "10 months (estimated)", "status": "Ongoing construction", "text": ""},
+{"img": "images/project-05.jpg", "title": "Aerodrome, Ibadan", "location": "Aerodrome, Ibadan", "timeframe": "18 months", "status": "", "text": ""},
+{"img": "images/project-06.jpg", "title": "Aerodrome, Ibadan", "location": "Aerodrome, Ibadan", "timeframe": "10 months", "status": "", "text": ""},
+{"img": "images/project-07.jpg", "title": "Total Garden, Ibadan", "location": "Total Garden, Ibadan", "timeframe": "8 months", "status": "", "text": ""},
+{"img": "images/project-08.jpg", "title": "Aerodrome, Ibadan", "location": "Aerodrome, Ibadan", "timeframe": "10 months", "status": "", "text": ""},
+{"img": "images/project-09.jpg", "title": "Bodija, Ibadan", "location": "Bodija, Ibadan", "timeframe": "12 months (estimated)", "status": "", "text": ""},
+{"img": "images/project-10.jpg", "title": "Liberty Area, Ibadan", "location": "Liberty Area, Ibadan", "timeframe": "6 months (estimated)", "status": "", "text": ""},
+{"img": "images/project-11.jpg", "title": "Akobo, Ibadan", "location": "Akobo, Ibadan", "timeframe": "4 months (estimated)", "status": "Ongoing renovation work", "text": ""},
+{"img": "images/project-12.jpg", "title": "Akobo, Ibadan", "location": "Akobo, Ibadan", "timeframe": "8 months", "status": "", "text": ""},
+{"img": "images/project-13.jpg", "title": "Bodija, Ibadan", "location": "Bodija, Ibadan", "timeframe": "10 months", "status": "", "text": ""},
+{"img": "images/project-14.jpg", "title": "Kolapo Ishola", "location": "Kolapo Ishola", "timeframe": "8 months", "status": "", "text": ""},
+{"img": "images/project-15.jpg", "title": "Aerodrome", "location": "Aerodrome", "timeframe": "10 months", "status": "", "text": ""}
+];
+const g=document.getElementById("gallery"),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+g.innerHTML=PROJECTS.map(p=>{
+ const rows=[["Location",p.location],["Timeframe",p.timeframe],["Status",p.status]].filter(r=>r[1]).map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join("");
+ return `<article class="proj"><div class="ph">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.title)}" loading="lazy">`:`<div class="empty">Project photograph to be added</div>`}</div><div class="body"><h3>${esc(p.title)}</h3>${rows?`<dl>${rows}</dl>`:""}${p.text?`<p>${esc(p.text)}</p>`:""}</div></article>`}).join("");
+document.getElementById("yr").textContent=new Date().getFullYear();
+document.querySelectorAll(".links a").forEach(a=>a.addEventListener("click",()=>document.getElementById("links").classList.remove("open")));
+document.getElementById("qf").addEventListener("submit",e=>{e.preventDefault();const f=new FormData(e.target);
+ const m=`Quote request – CONSTRUX MULTI-BIZ NIG. LTD.\nName: ${f.get("name")}\nPhone: ${f.get("phone")}\nEmail: ${f.get("email")}\nProject type: ${f.get("type")}\nLocation: ${f.get("loc")}\nDescription: ${f.get("desc")}`;
+ window.open("https://wa.me/2347034644361?text="+encodeURIComponent(m),"_blank")});
+document.getElementById("mail").addEventListener("click",e=>{const f=new FormData(document.getElementById("qf"));
+ e.currentTarget.href="mailto:construxnigltd06@gmail.com?subject="+encodeURIComponent("Quote request")+"&body="+encodeURIComponent(`Name: ${f.get("name")}\nPhone: ${f.get("phone")}\nProject type: ${f.get("type")}\nLocation: ${f.get("loc")}\n${f.get("desc")}`)});
+</script>
+</body>
+</html>
